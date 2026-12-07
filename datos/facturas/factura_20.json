@@ -1,0 +1,23 @@
+{
+  "archivo": "factura_20.pdf",
+  "descripcion": "Error: falta el NIF del emisor (solo aparece el del cliente)",
+  "esperado": {
+    "numero_factura": "TG-2026-1120",
+    "fecha": "2026-07-14",
+    "emisor_nombre": "Talleres Mecánicos Gualdo, S.L.",
+    "emisor_nif": null,
+    "lineas_iva": [
+      {
+        "base": "163.40",
+        "tipo": "21",
+        "cuota": "34.31"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "197.71"
+  },
+  "estado_esperado": "revisar",
+  "motivos_esperados": [
+    "campo_vacio"
+  ]
+}

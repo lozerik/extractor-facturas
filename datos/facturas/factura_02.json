@@ -1,0 +1,26 @@
+{
+  "archivo": "factura_02.pdf",
+  "descripcion": "Moderno; IVA 21 % y 10 %; fecha de vencimiento como distractor",
+  "esperado": {
+    "numero_factura": "DA/26/00873",
+    "fecha": "2026-02-17",
+    "emisor_nombre": "Distribuciones Gastronómicas Alcor, S.L.",
+    "emisor_nif": "B41705922",
+    "lineas_iva": [
+      {
+        "base": "249.40",
+        "tipo": "21",
+        "cuota": "52.37"
+      },
+      {
+        "base": "272.30",
+        "tipo": "10",
+        "cuota": "27.23"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "601.30"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

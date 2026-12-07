@@ -1,0 +1,23 @@
+{
+  "archivo": "factura_15.pdf",
+  "descripcion": "Error: total con dos cifras cambiadas (1.552,18 en lugar de 1.522,18)",
+  "esperado": {
+    "numero_factura": "GS-2026-0777",
+    "fecha": "2026-05-06",
+    "emisor_nombre": "Gráficas Sauce Impresores, S.L.",
+    "emisor_nif": "B37291507",
+    "lineas_iva": [
+      {
+        "base": "1258.00",
+        "tipo": "21",
+        "cuota": "264.18"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "1552.18"
+  },
+  "estado_esperado": "revisar",
+  "motivos_esperados": [
+    "total_incorrecto"
+  ]
+}

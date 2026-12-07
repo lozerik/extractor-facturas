@@ -1,0 +1,21 @@
+{
+  "archivo": "factura_12.pdf",
+  "descripcion": "Dos columnas; emisor S.A.; fecha con puntos",
+  "esperado": {
+    "numero_factura": "TQ/2026/2290",
+    "fecha": "2026-03-27",
+    "emisor_nombre": "Transportes Hermanos Quirós, S.A.",
+    "emisor_nif": "A06348122",
+    "lineas_iva": [
+      {
+        "base": "685.00",
+        "tipo": "21",
+        "cuota": "143.85"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "828.85"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

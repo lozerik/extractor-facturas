@@ -1,0 +1,44 @@
+[project]
+name = "extractor-facturas"
+version = "0.1.0"
+description = "Extrae datos de facturas PDF con un LLM local (Ollama), los valida, los guarda en SQLite y los exporta a Excel."
+readme = "README.md"
+authors = [{ name = "lozerik" }]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "ollama>=0.6.3",
+    "openpyxl>=3.1.5",
+    "pdfplumber>=0.11.11",
+    "pydantic>=2.14.4",
+    "sqlalchemy>=2.1.9",
+]
+
+[project.scripts]
+facturas = "extractor_facturas.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "reportlab>=5.1.2",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-local-folder = ["ayudas"]  # módulo de utilidades de los tests

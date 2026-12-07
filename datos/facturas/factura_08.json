@@ -1,0 +1,26 @@
+{
+  "archivo": "factura_08.pdf",
+  "descripcion": "Servicios; operación exenta (IVA 0 %) más una línea al 21 %",
+  "esperado": {
+    "numero_factura": "BRI-2026-118",
+    "fecha": "2026-05-12",
+    "emisor_nombre": "Academia de Formación Brisamar, S.L.",
+    "emisor_nif": "B46230850",
+    "lineas_iva": [
+      {
+        "base": "85.00",
+        "tipo": "21",
+        "cuota": "17.85"
+      },
+      {
+        "base": "600.00",
+        "tipo": "0",
+        "cuota": "0.00"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "702.85"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

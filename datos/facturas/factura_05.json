@@ -1,0 +1,21 @@
+{
+  "archivo": "factura_05.pdf",
+  "descripcion": "Dos columnas (proveedor y cliente a la misma altura); emisor S.A.",
+  "esperado": {
+    "numero_factura": "RV-2026-0031",
+    "fecha": "2026-02-03",
+    "emisor_nombre": "Reformas Integrales Valdecierzo, S.A.",
+    "emisor_nif": "A50392174",
+    "lineas_iva": [
+      {
+        "base": "4375.60",
+        "tipo": "21",
+        "cuota": "918.88"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "5294.48"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

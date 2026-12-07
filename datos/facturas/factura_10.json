@@ -1,0 +1,21 @@
+{
+  "archivo": "factura_10.pdf",
+  "descripcion": "Dos columnas; organismo público con NIF P y letra de control",
+  "esperado": {
+    "numero_factura": "PMD-2026/0093",
+    "fecha": "2026-05-28",
+    "emisor_nombre": "Patronato Municipal de Deportes de Villaclara",
+    "emisor_nif": "P3017300I",
+    "lineas_iva": [
+      {
+        "base": "154.00",
+        "tipo": "21",
+        "cuota": "32.34"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "186.34"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

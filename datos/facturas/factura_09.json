@@ -1,0 +1,21 @@
+{
+  "archivo": "factura_09.pdf",
+  "descripcion": "Compacto; cuota redondeada a la baja dentro de la tolerancia de 0,01 €",
+  "esperado": {
+    "numero_factura": "T-2026-0588",
+    "fecha": "2026-06-02",
+    "emisor_nombre": "PAPELERIA EL TINTERO AZUL CB",
+    "emisor_nif": "E72619489",
+    "lineas_iva": [
+      {
+        "base": "33.33",
+        "tipo": "21",
+        "cuota": "6.99"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "40.32"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

@@ -1,0 +1,26 @@
+{
+  "archivo": "factura_19.pdf",
+  "descripcion": "Error: el total a pagar no descuenta la retención de IRPF",
+  "esperado": {
+    "numero_factura": "ENP-26/031",
+    "fecha": "2026-06-11",
+    "emisor_nombre": "Elena Navarro Prieto",
+    "emisor_nif": "52718364H",
+    "lineas_iva": [
+      {
+        "base": "1500.00",
+        "tipo": "21",
+        "cuota": "315.00"
+      }
+    ],
+    "retencion_irpf": {
+      "tipo": "15",
+      "importe": "225.00"
+    },
+    "total": "1815.00"
+  },
+  "estado_esperado": "revisar",
+  "motivos_esperados": [
+    "total_incorrecto"
+  ]
+}

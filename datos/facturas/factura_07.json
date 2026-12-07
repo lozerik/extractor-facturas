@@ -1,0 +1,24 @@
+{
+  "archivo": "factura_07.pdf",
+  "descripcion": "Moderno; emisora con NIE; retención IRPF 7 %; fecha ISO",
+  "esperado": {
+    "numero_factura": "SM-0007",
+    "fecha": "2026-04-07",
+    "emisor_nombre": "Sofía Marchetti",
+    "emisor_nif": "Y4518273Y",
+    "lineas_iva": [
+      {
+        "base": "850.00",
+        "tipo": "21",
+        "cuota": "178.50"
+      }
+    ],
+    "retencion_irpf": {
+      "tipo": "7",
+      "importe": "59.50"
+    },
+    "total": "969.00"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

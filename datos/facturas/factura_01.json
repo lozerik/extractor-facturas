@@ -1,0 +1,21 @@
+{
+  "archivo": "factura_01.pdf",
+  "descripcion": "Clásico; IVA 21 %; emisor S.L.",
+  "esperado": {
+    "numero_factura": "F-2026-0142",
+    "fecha": "2026-03-09",
+    "emisor_nombre": "Suministros Industriales Ébano, S.L.",
+    "emisor_nif": "B28461135",
+    "lineas_iva": [
+      {
+        "base": "373.80",
+        "tipo": "21",
+        "cuota": "78.50"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "452.30"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

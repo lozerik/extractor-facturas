@@ -1,0 +1,23 @@
+{
+  "archivo": "factura_16.pdf",
+  "descripcion": "Error: NIF del emisor con la letra de control equivocada",
+  "esperado": {
+    "numero_factura": "JM-2026-045",
+    "fecha": "2026-02-24",
+    "emisor_nombre": "Javier Montalbán Ruiz",
+    "emisor_nif": "30418275V",
+    "lineas_iva": [
+      {
+        "base": "242.30",
+        "tipo": "21",
+        "cuota": "50.88"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "293.18"
+  },
+  "estado_esperado": "revisar",
+  "motivos_esperados": [
+    "nif_control"
+  ]
+}

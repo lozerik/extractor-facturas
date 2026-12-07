@@ -1,0 +1,21 @@
+{
+  "archivo": "factura_11.pdf",
+  "descripcion": "Moderno; 34 conceptos repartidos en dos páginas",
+  "esperado": {
+    "numero_factura": "FIM-26-01277",
+    "fecha": "2026-06-18",
+    "emisor_nombre": "Ferretería Industrial Montenegro, S.L.",
+    "emisor_nif": "B33124702",
+    "lineas_iva": [
+      {
+        "base": "1517.40",
+        "tipo": "21",
+        "cuota": "318.65"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "1836.05"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

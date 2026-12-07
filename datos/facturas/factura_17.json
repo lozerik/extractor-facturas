@@ -1,0 +1,23 @@
+{
+  "archivo": "factura_17.pdf",
+  "descripcion": "Error: la factura no tiene número",
+  "esperado": {
+    "numero_factura": null,
+    "fecha": "2026-03-20",
+    "emisor_nombre": "VIVEROS EL ROBLE VERDE SL",
+    "emisor_nif": "B18204735",
+    "lineas_iva": [
+      {
+        "base": "135.00",
+        "tipo": "10",
+        "cuota": "13.50"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "148.50"
+  },
+  "estado_esperado": "revisar",
+  "motivos_esperados": [
+    "campo_vacio"
+  ]
+}

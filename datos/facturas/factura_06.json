@@ -1,0 +1,31 @@
+{
+  "archivo": "factura_06.pdf",
+  "descripcion": "Clásico; tres tipos de IVA (21, 10 y 4 %); símbolo € delante",
+  "esperado": {
+    "numero_factura": "FV26-00419",
+    "fecha": "2026-01-22",
+    "emisor_nombre": "Mayorista de Alimentación Peñarrubia, S.L.",
+    "emisor_nif": "B50274190",
+    "lineas_iva": [
+      {
+        "base": "146.50",
+        "tipo": "21",
+        "cuota": "30.77"
+      },
+      {
+        "base": "190.00",
+        "tipo": "10",
+        "cuota": "19.00"
+      },
+      {
+        "base": "258.00",
+        "tipo": "4",
+        "cuota": "10.32"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "654.59"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

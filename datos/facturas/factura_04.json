@@ -1,0 +1,21 @@
+{
+  "archivo": "factura_04.pdf",
+  "descripcion": "Compacto tipo ticket; IVA 10 %; NIF con guion; importes sin símbolo",
+  "esperado": {
+    "numero_factura": "A-118",
+    "fecha": "2026-03-15",
+    "emisor_nombre": "CATERING MESON DEL ARCE SL",
+    "emisor_nif": "B-19382647",
+    "lineas_iva": [
+      {
+        "base": "357.50",
+        "tipo": "10",
+        "cuota": "35.75"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "393.25"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

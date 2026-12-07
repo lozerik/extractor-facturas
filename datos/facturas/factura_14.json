@@ -1,0 +1,23 @@
+{
+  "archivo": "factura_14.pdf",
+  "descripcion": "Error: cuota de IVA mal calculada (201,00 en lugar de 210,00)",
+  "esperado": {
+    "numero_factura": "L-26-0304",
+    "fecha": "2026-04-01",
+    "emisor_nombre": "LIMPIEZAS ALBOR SL",
+    "emisor_nif": "B30491260",
+    "lineas_iva": [
+      {
+        "base": "1000.00",
+        "tipo": "21",
+        "cuota": "201.00"
+      }
+    ],
+    "retencion_irpf": null,
+    "total": "1201.00"
+  },
+  "estado_esperado": "revisar",
+  "motivos_esperados": [
+    "cuota_incorrecta"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "archivo": "factura_03.pdf",
+  "descripcion": "Servicios; autónoma con DNI; retención IRPF 15 %; fecha en letra",
+  "esperado": {
+    "numero_factura": "2026/017",
+    "fecha": "2026-04-30",
+    "emisor_nombre": "Lucía Ferrándiz Olmo",
+    "emisor_nif": "48291736Q",
+    "lineas_iva": [
+      {
+        "base": "2000.00",
+        "tipo": "21",
+        "cuota": "420.00"
+      }
+    ],
+    "retencion_irpf": {
+      "tipo": "15",
+      "importe": "300.00"
+    },
+    "total": "2120.00"
+  },
+  "estado_esperado": "ok",
+  "motivos_esperados": []
+}

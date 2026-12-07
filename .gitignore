@@ -1,0 +1,13 @@
+# Entorno y cachés
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Salidas locales (se regeneran con la CLI)
+*.db
+*.xlsx
+
+# Facturas al azar de «generar_facturas.py --extra» (se regeneran con el mismo comando)
+datos/facturas_extra/
